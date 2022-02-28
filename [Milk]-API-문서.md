@@ -1,2 +1,2 @@
-[API 문서.xlsx](https://github.com/STOVE-Milk/steam-clone/files/8103452/API.xlsx)
-https://docs.google.com/spreadsheets/d/1NmEUcdA1a5VPHRbN1bDj_5DzdJtYtxrzz0wexQFJeCY/edit?usp=sharing
+파일 다운로드: [API 문서.xlsx](https://github.com/STOVE-Milk/steam-clone/files/8103452/API.xlsx) <br/>
+공용 편집 문서 링크: https://docs.google.com/spreadsheets/d/1NmEUcdA1a5VPHRbN1bDj_5DzdJtYtxrzz0wexQFJeCY/edit?usp=sharing
